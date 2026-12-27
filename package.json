@@ -18,7 +18,7 @@
 		"verify": "pnpm check && pnpm typecheck && pnpm audit --audit-level high && pnpm build && pnpm test:smoke"
 	},
 	"dependencies": {
-		"@radix-ui/react-slot": "^1.5.3",
+		"@radix-ui/react-slot": "^1.5.4",
 		"@vercel/analytics": "^2.0.1",
 		"@vercel/speed-insights": "^2.1.1",
 		"class-variance-authority": "^0.7.1",
